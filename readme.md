@@ -30,11 +30,12 @@ Dự án ứng dụng **Hệ chuyên gia Logic mờ (Fuzzy Logic)** kết hợp 
     * [Overpass API](https://overpass-api.de/) (Truy xuất mạng lưới đường đi OpenStreetMap)
 
 ## 📁 Cấu trúc dự án
-
+```
 ├── main.py              # Giao diện chính (Streamlit UI), xử lý logic frontend và quản lý trạng thái.
 ├── fuzzy_logic.py       # Chứa hệ luật suy diễn mờ (Fuzzy Rules), hàm thành viên và gọi API (Thời tiết, Nhà hàng).
 ├── routing_logic.py     # Xây dựng đồ thị đường đi và áp dụng thuật toán Dijkstra tìm khoảng cách thực tế.
 └── README.md            # Tài liệu dự án
+```
 ---
 ## 🚀 Hướng dẫn Cài đặt & Khởi chạy
 1. Yêu cầu hệ thống
